@@ -70,3 +70,9 @@ Thumbs.db
 
 # Project specific
 *.lnk
+
+.venv   
+.opencode   
+openspec
+.kilocode
+.gemini
